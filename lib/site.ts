@@ -5,7 +5,7 @@ export const site = {
   checkedMonth: "Dezembro 2026",
   entity: "Aysu Şəfiyeva",
   // Postal address of the publisher; shown in the footer and on the contact page when set.
-  address: "",
+  address: "AZ0100, Azerbaijão",
   email: "hello@ptcasinoguide.com",
   ageStorageKey: "ptcg-age-ok",
 } as const;

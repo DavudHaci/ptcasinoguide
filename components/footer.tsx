@@ -77,8 +77,12 @@ export function Footer() {
         <div className="mt-6 space-y-2 border-t border-line pt-4 text-[0.8rem] text-soft">
           <p className="font-bold text-gold-light">Proibido a menores de 18 anos. Jogue com responsabilidade.</p>
           <p className="max-w-[70ch]">
-            Os links comerciais do {site.name} levam apenas a operadores licenciados pelo SRIJ para as atividades
-            promovidas. Este site contém links publicitários e podemos receber uma comissão.
+            <strong className="text-muted">Transparência comercial:</strong> O {site.name} pode receber uma comissão
+            através de ligações de afiliado. As relações comerciais podem influenciar a seleção e a ordem de
+            apresentação dos operadores. O website não explora jogos de fortuna ou azar nem aceita apostas.
+          </p>
+          <p className="max-w-[70ch]">
+            Os links comerciais levam apenas a operadores licenciados pelo SRIJ para as atividades promovidas.
           </p>
           <p>
             © 2026 {site.name} · Atualizado a {site.updated}

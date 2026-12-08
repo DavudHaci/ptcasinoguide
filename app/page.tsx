@@ -120,8 +120,9 @@ export default function Home() {
               ))}
             </ul>
             <p className="my-2 mb-3 border-l-[3px] border-gold pl-2.5 text-[0.8rem] leading-snug text-muted desk:m-0">
-              Podemos receber uma comissão se usar os nossos links. A ordem é editorial e não indica probabilidade de
-              ganhar. 18+.
+              <strong className="text-gold-light">Transparência comercial:</strong> O {site.name} pode receber uma
+              comissão através de ligações de afiliado. As relações comerciais podem influenciar a seleção e a ordem de
+              apresentação dos operadores. O website não explora jogos de fortuna ou azar nem aceita apostas.
             </p>
           </div>
         </div>
