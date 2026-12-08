@@ -16,14 +16,14 @@ const method = [
 
 const compare = [
   { title: "Jogos licenciados", text: "Confirme que a licença cobre o que quer jogar. Nem todos os operadores têm póquer ou bacará." },
-  { title: "Tipo de oferta", text: "Bónus de depósito, rodadas grátis e cashback funcionam de forma diferente. Nenhum é dinheiro levantável no primeiro dia." },
+  { title: "Tipo de oferta", text: "Bónus de depósito, jogadas grátis e cashback funcionam de forma diferente. Nenhum é dinheiro levantável no primeiro dia." },
   { title: "Rollover e prazo", text: "Um requisito de aposta mais baixo e um prazo mais longo são mais fáceis de cumprir do que um valor grande." },
-  { title: "Depósito mínimo", text: "Comece com pouco. Pode sempre depositar mais tarde, e os limites são mais fáceis de definir desde o início." },
+  { title: "Depósito mínimo", text: "Consulte o depósito mínimo exigido. Defina um limite de depósito antes de começar e respeite os limites definidos." },
 ];
 
 const profiles = [
-  { title: "Primeira vez", text: "Procure o depósito mínimo mais baixo e o rollover mais leve." },
-  { title: "Slots", text: "Confirme que slots contam para o rollover e se as rodadas grátis se limitam a certos jogos." },
+  { title: "Primeira vez", text: "Consulte os requisitos de depósito e o rollover antes de aceitar uma oferta." },
+  { title: "Slots", text: "Confirme que slots contam para o rollover e se as jogadas grátis se limitam a certos jogos." },
   { title: "Jogos de mesa", text: "Roleta e blackjack costumam contar menos para o rollover. Um cashback pode ser mais simples." },
   { title: "Sem bónus", text: "Pode recusar a oferta de boas-vindas. Assim não há rollover a cumprir antes de levantar." },
 ];
@@ -223,7 +223,7 @@ export default function Home() {
           <div className="max-w-[68ch]">
             <p className={eyebrow}>O seu perfil</p>
             <h2 id="g-profile" className={h2}>
-              Que oferta combina com a sua forma de jogar
+              Características e condições das ofertas
             </h2>
             <p className={lead}>
               Nenhuma oferta serve para todos. É legal ter conta em vários operadores licenciados. Os limites que define

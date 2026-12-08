@@ -71,7 +71,7 @@ export function OperatorCard({ op, rank }: { op: Operator; rank: number }) {
           <p className="mt-1.5 text-[0.8rem] leading-snug text-muted">{op.offer.keyTerms}</p>
         </div>
         <details className="conds border-t border-line-strong">
-          <summary className="plain-summary px-3 py-2 text-[0.8rem] font-bold text-gold-light">Todas as condições da oferta</summary>
+          <summary className="plain-summary px-3 py-2 text-[0.8rem] font-bold text-gold-light">Informações gerais sobre a oferta</summary>
           <ul className="list-disc space-y-1.5 pr-3.5 pb-1 pl-7 text-[0.85rem] leading-relaxed text-muted marker:text-gold">
             {op.offer.conditions.map((c) => (
               <li key={c}>{c}</li>
