@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
 import { ProsePage } from "@/components/prose-page";
+import { srijRegisterUrl } from "@/lib/operators";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Como ordenamos a lista",
-  description: `Como o ${site.name} ordena os casinos online licenciados pelo SRIJ: licenças verificáveis, condições visíveis e ofertas fáceis de entender. A ordem é uma opinião, não uma probabilidade.`,
+  description: `Como o ${site.name} escolhe e ordena os casinos online licenciados pelo SRIJ. A ordem é editorial, pode refletir acordos comerciais e não é uma probabilidade de ganhar.`,
 };
 
 export default function CriteriaPage() {
@@ -14,46 +15,43 @@ export default function CriteriaPage() {
         A ordem da lista é a nossa opinião editorial. Não é uma probabilidade de ganhar, uma taxa de retorno nem uma
         promessa de lucro. Os jogos de casino têm vantagem da casa. Pode perder o seu depósito.
       </p>
-      <h2>O que cada cartão tem de mostrar</h2>
+      <h2>Quem pode entrar na lista</h2>
       <ul>
         <li>
-          <strong>Uma licença verificável.</strong> Cada cartão indica a entidade exploradora e liga ao registo público
-          do SRIJ. Operadores sem licença para a atividade não são incluídos.
+          <strong>Licença de casino ativa do SRIJ.</strong> Só incluímos marcas que constam do{" "}
+          <a href={srijRegisterUrl} target="_blank" rel="noopener noreferrer">
+            registo de entidades licenciadas do SRIJ
+          </a>{" "}
+          com uma licença de jogos de fortuna ou azar.
         </li>
         <li>
-          <strong>Só jogos licenciados.</strong> As etiquetas de jogos mostram o que a licença cobre. Atividades
-          suspensas não são promovidas.
-        </li>
-        <li>
-          <strong>As condições essenciais da oferta.</strong> O depósito mínimo, o rollover e o prazo ficam visíveis no
-          cartão. A lista completa vem das regras oficiais do operador.
+          <strong>Atividade não suspensa.</strong> Marcas cuja exploração está suspensa no registo não são incluídas.
         </li>
       </ul>
-      <h2>O que faz um operador subir</h2>
+      <h2>O que cada cartão mostra</h2>
       <ul>
+        <li>A marca, o domínio e a entidade exploradora, tal como constam do registo do SRIJ.</li>
+        <li>O número da licença de casino, com ligação ao registo.</li>
+        <li>Os jogos que a licença autoriza, como slots, roleta, blackjack, bacará ou póquer.</li>
         <li>
-          <strong>Rollover mais leve.</strong> Um requisito de aposta mais baixo e um prazo mais longo valem mais do que
-          um bónus maior.
-        </li>
-        <li>
-          <strong>Depósito mínimo mais baixo.</strong> Um primeiro pagamento menor é mais fácil para um novo jogador.
-        </li>
-        <li>
-          <strong>Um produto mais simples.</strong> Preferimos ofertas que um jogador novo consiga entender.
+          Uma ligação para a oferta de boas-vindas no site do operador. Não indicamos valores de bónus que não
+          tenhamos confirmado nas regras oficiais do operador.
         </li>
       </ul>
-      <h2>O que a ordem não é</h2>
+      <h2>Como a ordem é definida</h2>
       <p>
-        Um bónus maior não fica automaticamente em primeiro lugar. As parcerias comerciais podem influenciar os
-        operadores incluídos e a sua ordem. Um pagamento de um operador não nos permite inventar uma licença, um bónus
-        ou uma condição. Se a oferta no cartão for diferente da do site do operador, vale a do operador, e o cartão deve
-        ser corrigido.
+        A ordem é escolhida pela equipa editorial e pode refletir acordos comerciais com os operadores. Não se baseia
+        em valores de bónus, que não comparamos. A posição de uma marca não significa que seja melhor para si.
       </p>
-      <h2>Manter a página honesta</h2>
       <p>
-        Atualizamos o cartão quando um bónus ou uma licença muda. Um bónus desatualizado é uma alegação enganosa. As
-        condições significativas — pelo menos o rollover e o depósito mínimo — ficam no cartão, junto ao título,
-        também no telemóvel.
+        Um pagamento de um operador não nos permite inventar uma licença, um bónus ou uma condição. Se a informação de
+        um cartão for diferente da do site do operador ou do registo do SRIJ, valem essas fontes, e o cartão é
+        corrigido.
+      </p>
+      <h2>Atualizações</h2>
+      <p>
+        Verificamos as licenças no registo do SRIJ e atualizamos a data da verificação na página inicial. Última
+        verificação: {site.updated}.
       </p>
     </ProsePage>
   );

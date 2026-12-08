@@ -29,7 +29,9 @@ export function OperatorCard({ op, rank }: { op: Operator; rank: number }) {
               {op.domain}
             </span>
           </h3>
-          <p className="mt-1 hidden text-[0.72rem] uppercase tracking-[0.04em] text-soft sm:block">{op.company}</p>
+          <p className="mt-1 text-[0.68rem] leading-snug uppercase tracking-[0.04em] text-soft sm:text-[0.72rem]">
+            {op.company}
+          </p>
         </div>
       </div>
 

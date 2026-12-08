@@ -1,12 +1,11 @@
 export const site = {
   name: "PT Casino Guide",
   url: "https://www.ptcasinoguide.com",
-  // Keep true until every operator, licence, link, and company detail below is real.
-  sample: true,
-  updated: "7 de dezembro de 2026",
+  updated: "8 de dezembro de 2026",
   checkedMonth: "Dezembro 2026",
-  entity: "[Nome da entidade legal]",
-  address: "[Morada da sede]",
+  entity: "Aysu Şəfiyeva",
+  // Postal address of the publisher; shown in the footer and on the contact page when set.
+  address: "",
   email: "hello@ptcasinoguide.com",
   ageStorageKey: "ptcg-age-ok",
 } as const;

@@ -24,12 +24,10 @@ export default function TermsPage() {
         Bónus, requisitos de aposta e depósitos mínimos mudam. Vale o que estiver publicado no site do operador no
         momento em que aceita a oferta.
       </p>
-      {site.sample && (
-        <p>
-          Enquanto os valores atuais das ofertas não forem adicionados, a lista descreve apenas operadores licenciados.
-          Confirme cada oferta no site do operador antes de depositar.
-        </p>
-      )}
+      <p>
+        Os cartões não indicam valores de bónus que não tenhamos confirmado nas regras oficiais do operador. Confirme
+        cada oferta no site do operador antes de depositar.
+      </p>
       <h2>Links</h2>
       <p>
         Os botões para sites externos são links de afiliado, salvo indicação em contrário. Podemos receber uma comissão.

@@ -11,33 +11,8 @@ export const metadata: Metadata = {
 export default function AboutPage() {
   return (
     <ProsePage title={`Sobre o ${site.name}`} current="about">
-      {site.sample && (
-        <>
-          <p>
-            <strong>Conclua estes passos antes de anunciar.</strong>
-          </p>
-          <ul>
-            <li>
-              Em <code>lib/operators.ts</code>, substitua cada <code>visitUrl</code> pelo seu link de afiliado e
-              adicione a oferta de boas-vindas atual a partir das regras oficiais de cada operador.
-            </li>
-            <li>Volte a verificar cada licença no registo do SRIJ antes de cada campanha.</li>
-            <li>
-              Indique a entidade legal e a morada da sede em <code>lib/site.ts</code> e confirme que{" "}
-              {site.email} recebe correio.
-            </li>
-            <li>
-              Defina <code>sample: false</code> em <code>lib/site.ts</code> só depois de estes dados serem verdadeiros.
-            </li>
-            <li>
-              Anuncie apenas em Portugal, com a certificação de jogo da Google válida para Portugal, e no mesmo idioma
-              desta página.
-            </li>
-          </ul>
-        </>
-      )}
       <p>
-        O {site.name} publica uma lista curta de operadores de casino online licenciados pelo SRIJ, para adultos. Não
+        O {site.name} é editado por {site.entity}. Publica uma lista curta de operadores de casino online licenciados pelo SRIJ, para adultos. Não
         somos um casino, uma casa de apostas nem uma empresa de pagamentos. Não abrimos contas de jogador, não aceitamos
         apostas e não guardamos saldos.
       </p>

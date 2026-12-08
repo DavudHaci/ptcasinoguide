@@ -26,9 +26,13 @@ export default function ContactPage() {
         página de <Link href="/jogo-responsavel">jogo responsável</Link> em vez de esperar pela nossa resposta.
       </p>
       <address className="mb-4 not-italic leading-relaxed text-[#e2d8c3]">
-        {site.entity}
-        <br />
-        {site.address}
+        Editor: {site.entity}
+        {site.address && (
+          <>
+            <br />
+            {site.address}
+          </>
+        )}
       </address>
     </ProsePage>
   );

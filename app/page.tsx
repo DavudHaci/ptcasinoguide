@@ -5,12 +5,12 @@ import { SiteShell } from "@/components/site-shell";
 import { operators } from "@/lib/operators";
 import { helpLinks, site } from "@/lib/site";
 
-const trust = ["Licença SRIJ em cada cartão", "Entidade exploradora identificada", "Condições visíveis", "18+"];
+const trust = ["Licença SRIJ em cada cartão", "Entidade exploradora identificada", "Jogos licenciados", "18+"];
 
 const method = [
   { title: "Registo do SRIJ", text: "Confirmamos a marca, a entidade exploradora, o domínio e a licença de cada atividade." },
   { title: "Jogos licenciados", text: "Mostramos apenas os jogos abrangidos pela licença. Atividades suspensas não são promovidas." },
-  { title: "Condições da oferta", text: "Só publicamos uma oferta quando as condições essenciais constam das regras oficiais do operador." },
+  { title: "Ofertas", text: "Não indicamos valores de bónus que não tenhamos confirmado. Cada cartão liga à oferta no site do operador." },
   { title: "Datas e fontes", text: "A lista indica a data da última verificação e cada cartão tem ligação às fontes." },
 ];
 
@@ -153,7 +153,7 @@ export default function Home() {
           </p>
           <p className={lead}>
             Esta página mostra uma lista de operadores licenciados, com a empresa por trás de cada marca, a sua licença
-            e as condições essenciais da oferta de boas-vindas. O {site.name} não aceita apostas nem depósitos. O
+            e os jogos que essa licença autoriza. O {site.name} não aceita apostas nem depósitos. O
             registo e o jogo acontecem no site de cada operador.
           </p>
         </section>
@@ -199,7 +199,7 @@ export default function Home() {
               Como verificamos a informação
             </h2>
             <p className={lead}>
-              Cada cartão tem por base fontes públicas: o registo do SRIJ e as regras oficiais das ofertas do operador.
+              Cada cartão tem por base fontes públicas: o registo do SRIJ e o site oficial do operador.
               Leia os critérios completos em{" "}
               <Link href="/criterios" className={goldLink}>
                 Como ordenamos a lista

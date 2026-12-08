@@ -90,7 +90,7 @@ export const operators: Operator[] = [
     domain: "casinoportugal.pt",
     company: "SFP Online S.A.",
     color: "#7a1f2b",
-    kicker: "Mais jogos de mesa",
+    kicker: "Roleta, blackjack e bacará",
     products: ["Slots", "Roleta", "Blackjack", "Bacará"],
     licence: "009",
   }),

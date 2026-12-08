@@ -30,8 +30,12 @@ export function Footer() {
             <address className="mt-2 not-italic leading-relaxed">
               Editor: {site.entity}
               <br />
-              {site.address}
-              <br />
+              {site.address && (
+                <>
+                  {site.address}
+                  <br />
+                </>
+              )}
               <a className={linkClass} href={`mailto:${site.email}`}>
                 {site.email}
               </a>

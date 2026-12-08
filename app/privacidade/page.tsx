@@ -15,7 +15,9 @@ export default function PrivacyPage() {
         um chat ou uma etiqueta publicitária, esta página será atualizada antes de recolhermos qualquer dado.
       </p>
       <h2>Quem somos</h2>
-      <p>O responsável pelo tratamento é o editor identificado no rodapé.</p>
+      <p>
+        O responsável pelo tratamento é {site.entity}, editora do {site.name}, contactável em {site.email}.
+      </p>
       <h2>O que guardamos</h2>
       <p>
         Se tocar em “Tenho 18 anos ou mais”, o navegador guarda um indicador chamado <code>{site.ageStorageKey}</code>{" "}
@@ -24,11 +26,18 @@ export default function PrivacyPage() {
       </p>
       <p>
         Não pedimos que crie uma conta e o site não define cookies próprios. Os tipos de letra são servidos a partir
-        deste domínio, por isso não há pedidos a fornecedores de tipos de letra. Não há pixels publicitários.
+        deste domínio, por isso não há pedidos a fornecedores de tipos de letra. Não usamos ferramentas de
+        estatística, pixels publicitários nem etiquetas de conversão.
+      </p>
+      <p>
+        Se chegar através de um anúncio da Google, o endereço pode incluir um identificador de clique (por exemplo,{" "}
+        <code>gclid</code>). Este site não lê nem guarda esse identificador.
       </p>
       <h2>Terceiros</h2>
       <p>
-        Os botões da lista abrem o site de um operador. A partir desse momento aplica-se a política de privacidade do
+        Os botões da lista abrem o site de um operador. Quando um botão é um link de afiliado, o endereço pode passar
+        por uma rede de afiliação e incluir um código que identifica o {site.name} como origem da visita; o operador ou
+        a rede podem definir cookies no domínio deles. A partir desse momento aplica-se a política de privacidade do
         operador. Os operadores e o nosso fornecedor de alojamento (Vercel) podem registar dados técnicos, como o
         endereço IP, nos seus registos.
       </p>
